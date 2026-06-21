@@ -1,0 +1,7 @@
+The server's job is:
+
+Open a port.
+Wait for clients.
+Accept connections.
+Exchange data.
+Repeat forever.
